@@ -11,7 +11,7 @@ This registry is a starting point for tracking proposed predictions and tests ac
 | Eigenmode Orbital Dynamics | [Exoplanet predictions](https://github.com/Bel-Rick-Research/eigenmode-orbital-dynamics/blob/main/paper/EXOPLANET-PREDICTIONS.md) | Retrospective and blind-prediction categories; consult the catalog for individual methods and outcomes. |
 | Unified Aetheric Spectroscopy | [Research-boundary tickets](https://github.com/Bel-Rick-Research/unified-aetheric-spectroscopy/blob/main/TICKETS.md) | Open mechanisms and derivations; these are not automatically validated predictions. |
 | Continuum Electrodynamics and Astrophysical Plasma Filaments | [Research-boundary tickets](https://github.com/Bel-Rick-Research/Continuum-Electrodynamics-and-Astrophysical-Plasma-Filaments/blob/main/TICKETS.md) | Open theoretical questions and boundaries. |
-| Beyond Gene-Centric Determinism | Planned | Manuscripts are unpublished; no individual predictions are listed here yet. |
+| Beyond Gene-Centric Determinism (Paper 1: The 1D-to-3D Compiler Gap) | [Predictions catalog](https://github.com/Bel-Rick-Research/The-1D-to-3D-Compiler-Gap#falsifiable-predictions-catalog) | PRED-01 to PRED-04 defined with quantitative falsification metrics (re-sculpting, proteomic equivalence, isotropic bootstrapping failure, and compiler override). |
 
 ## Adding an individual prediction
 
